@@ -1,0 +1,6 @@
+{
+  "name": "Squadron Forge",
+  "description": "Web-native multi-agent team orchestrator, task wave scheduler, command console, and GitHub repository kit builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
